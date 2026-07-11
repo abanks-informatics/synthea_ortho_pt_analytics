@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# DBeaver / database temp files
+.dbeaver/
+*.log
+
+# Synthea output (too large for repo, regeneratable)
+output/
+csv/
+
+# Environment / secrets
+.env
+*.pem
